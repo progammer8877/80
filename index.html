@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffe Ryan - Suasana Nyaman Abadi</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <header class="hero">
+        <nav>
+            <div class="logo">Caffe Ryan</div>
+            <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+            <ul id="nav-menu">
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#menu">Blog</a></li>
+                <li><a href="#contact">Kontak</a></li>
+                <li><a href="#menu" class="discount">Discount</a></li>
+            </ul>
+        </nav>
+        <div class="hero-text">
+            <h1>Carivon Caffe</h1>
+            <a href="#menu" class="btn-explore">Jelajahi Menu</a>
+        </div>
+        
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Menu</h2>
+        <p class="promo-text">Imlek Penuh Berkah untuk Seluruh Keluarga</p>
+        
+        <div class="menu-title"><h3>Menu Utama</h3></div>
+        <div class="menu-grid">
+            <div class="menu-card" onclick="openModal('Ice Americano', 'ice-americano.jpg', 'Kopi hitam dingin yang menyegarkan.', 20000)">
+                <img src="americano.jpg" alt="Ice Americano">
+                <h4>Ice Americano</h4>
+                <p class="price">20000 <del>30000</del></p>
+            </div>
+            <div class="menu-card" onclick="openModal('Long Coffee', 'long-coffee.jpg', 'Kopi panjang yang kaya rasa dan sempurna.', 20000)">
+                <img src="longcoffe.jpg" alt="Long Coffee">
+                <h4>Long Coffee</h4>
+                <p class="price">20000 <del>30000</del></p>
+            </div>
+            <div class="menu-card" onclick="openModal('Cappuccino', 'cappuccino.jpg', 'Minuman cappuccino dengan latte art yang indah.', 20000)">
+                <img src="cappuccino.jpg" alt="Cappuccino">
+                <h4>Cappuccino</h4>
+                <p class="price">20000 <del>35000</del></p>
+            </div>
+            <div class="menu-card" onclick="openModal('Latte Macchiato', 'latte-macchiato.jpg', 'Perpaduan sempurna kopi dan susu yang lembut.', 22000)">
+                <img src="latte.jpg" alt="Latte Macchiato">
+                <h4>Latte Macchiato</h4>
+                <p class="price">22000 <del>30000</del></p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Modal untuk Detail Menu -->
+    <div id="menuModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <p class="modal-price">Harga: <span id="modalPrice"></span></p>
+        </div>
+    </div>
+
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <img src="spaghetti.jpg" alt="Spaghetti Caffe Ryan">
+            <div class="about-text">
+                <h2>Tentang Kami</h2>
+                <p>Caffe Ryan menawarkan suasana nyaman untuk bersantai sambil menikmati espresso, latte, dan menu spesial lainnya.</p>
+                <a href="#menu" class="btn">Lihat Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="service-content">
+            <img src="coffee-drink.jpg" alt="Minuman Spesial">
+            <div class="service-text">
+                <h2>Layanan Kami</h2>
+                <p>Kami menawarkan layanan kenyamanan, Wi-Fi, serta program diskon menarik untuk pelanggan setia.</p>
+                <button onclick="openServicesModal()" class="btn-dark">Detail Layanan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal untuk Detail Layanan -->
+    <div id="servicesModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close-btn" onclick="closeServicesModal()">&times;</span>
+            <h2>Layanan Kami yang Luar Biasa</h2>
+            
+            <div class="services-detail">
+                <div class="service-item">
+                    <h3>☕ Layanan Kami – Ryan Caffe</h3>
+                </div>
+                <div class="service-item">
+                    <h3>🍽️ Layanan Dine-In (Makan di Tempat)</h3>
+                    <p>Kami menyediakan area makan yang nyaman dengan suasana hangat dan tenang.</p>
+                </div>
+                <div class="service-item">
+                    <h3>📶 WiFi Gratis & Area Nyaman</h3>
+                    <p>Ryan Caffe menyediakan WiFi gratis dengan koneksi stabil serta area duduk yang nyaman. Cocok untuk pelajar, mahasiswa, maupun pekerja yang ingin belajar, bekerja, atau sekadar bersantai.</p>
+                </div>
+                <div class="service-item">
+                    <h3>🍰 Menu Lengkap & Berkualitas</h3>
+                </div>
+                <div class="service-item">
+                    <h3>🎁 Promo & Layanan Pelanggan</h3>
+                    <p>Ryan Caffe menyediakan promo menarik, paket hemat, serta layanan kritik dan saran melalui form kontak. Masukan dari pelanggan sangat berarti bagi kami untuk terus meningkatkan kualitas layanan.</p>
+                </div>
+                <div class="service-item">
+                    <h3>🎶 Hiburan & Ryan Caffe</h3>
+                    <p>menghadirkan musik santai untuk menciptakan suasana yang lebih hidup namun tetap nyaman.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="gallery" class="gallery-section">
+        <h2>Galeri</h2>
+        <div class="gallery-grid">
+            <img src="interior1.jpg" alt="Interior 1">
+            <img src="interior2.jpg" alt="Interior 2">
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Hubungi Kami untuk reservasi</h2>
+                <p>Telepon: 085-123-4567 | Email: @caferyan</p>
+                <p>Jl. Contoh Kopi No. 123, Kota Tangerang.</p>
+            </div>
+            <form class="contact-form">
+                <label>Nama</label>
+                <input type="text">
+                <label> email</label>
+                <input type="email" required>
+                <label>Pesan</label>
+                <textarea rows="4"></textarea>
+                <button type="submit" class="btn-submit">Kirim</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer-bottom">
+        <div class="footer-grid">
+            <div>
+                <h4>Jam Operasional</h4>
+                <p>Senin–Minggu: 11:00–21:00</p>
+            </div>
+            <div>
+                <h4>Sosial Media</h4>
+                <p>Instagram: @cofferyan</p>
+            </div>
+            <div>
+                <h4>Kontak</h4>
+                <p>cofferyan@gmail.com</p>
+                <p>(021) 123-4567</p>
+            </div>
+        </div>
+    </footer>
+<footer class="footer-bottom">
+        </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

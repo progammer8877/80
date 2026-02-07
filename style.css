@@ -1,0 +1,496 @@
+:root {
+    --brown-bg: #744d3d;
+    --dark-bg: #12100e;
+    --text-white: #ffffff;
+    --text-gold: #f4e4d4;
+}
+
+body {
+    margin: 0;
+    font-family: 'Serif', 'Georgia', Times, serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- HERO SECTION DENGAN BACKGROUND FOTO --- */
+.hero {
+    height: 70vh;
+    /* GANTI 'beranda.jpg' sesuai nama file fotomu */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('beranda.jpg') center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.9rem;
+}
+
+.hamburger {
+    display: none;
+}
+
+.hero-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    font-weight: 300;
+    margin: 0;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.btn-explore {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 50px;
+    background-color: #ffd700;
+    color: #333;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+.btn-explore:hover {
+    background-color: #ffed4e;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.6);
+}
+
+/* --- MENU SECTION --- */
+.menu-section {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.menu-section h2 {
+    color: #744d3d;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.menu-section .promo-text {
+    color: #d97634;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+.menu-title {
+    color: #744d3d;
+    font-weight: bold;
+}
+
+/* --- MENU CARDS --- */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+    padding: 0 50px;
+}
+
+.menu-card {
+    background: #f5f5f5;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    color: #333;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-card h4 {
+    margin: 15px 0 10px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.menu-card .price {
+    color: #a67c52;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+.menu-card .price del {
+    color: #999;
+    font-size: 0.9rem;
+    margin-left: 8px;
+}
+
+/* --- MODAL --- */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+    background-color: #fefef5;
+    margin: 5% auto;
+    padding: 40px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #a67c52;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+    color: #744d3d;
+}
+
+.modal-image {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.modal-content h3 {
+    color: #333;
+    margin: 20px 0;
+    font-size: 1.5rem;
+}
+
+.modal-content p {
+    color: #666;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.modal-price {
+    color: #a67c52;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+
+/* --- MODAL LARGE UNTUK SERVICES --- */
+.modal-large {
+    max-width: 700px;
+    width: 95%;
+}
+
+.modal-large h2 {
+    color: #744d3d;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.services-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    text-align: left;
+}
+
+.service-item {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #a67c52;
+}
+
+.service-item h3 {
+    color: #744d3d;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.service-item ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.service-item li {
+    padding: 8px 0;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+}
+
+.service-item li:last-child {
+    border-bottom: none;
+}
+
+.service-item strong {
+    color: #a67c52;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* --- ABOUT & SERVICES --- */
+.about-section, .services-section {
+    padding: 80px 50px;
+    display: flex;
+    justify-content: center;
+    background-color: var(--brown-bg);
+    color: white;
+}
+
+.services-section { background-color: white; color: #744d3d; }
+
+.about-content, .service-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+}
+
+.about-content img, .service-content img { 
+    width: 400px; 
+    border-radius: 8px; 
+}
+
+/* --- BUTTONS --- */
+.btn, .btn-dark, .btn-submit {
+    display: inline-block;
+    padding: 12px 25px;
+    background: white;
+    color: var(--brown-bg);
+    text-decoration: none;
+    border-radius: 5px 20px 5px 20px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.btn-dark, .btn-submit { 
+    background: var(--brown-bg); 
+    color: white; 
+    border: none; 
+    cursor: pointer;
+}
+
+/* --- GALLERY --- */
+.gallery-section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* --- CONTACT & FOOTER --- */
+.contact-section { padding: 80px 50px; }
+.contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.footer-bottom {
+    background: var(--dark-bg);
+    color: #ccc;
+    padding: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    font-size: 0.9rem;
+}
+/* Efek Transisi Scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* --- RESPONSIVE FIX --- */
+@media screen and (max-width: 768px) {
+    /* 1. Reset Padding yang terlalu besar */
+    nav, .menu-section, .about-section, .services-section,
+    .gallery-section, .contact-section, .footer-bottom {
+        padding: 40px 20px; /* Kurangi padding dari 50px ke 20px */
+    }
+
+    /* 2. Sembunyikan Navigasi yang meluber atau buat jadi vertikal */
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background: rgba(0,0,0,0.8);
+        z-index: 1000;
+        padding: 10px 20px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    nav ul {
+        position: fixed;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: rgba(0,0,0,0.9);
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        display: none;
+        z-index: 999;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    nav ul li a {
+        font-size: 1rem;
+    }
+
+    /* 3. Perbaiki Judul Hero yang terlalu besar */
+    .hero-text h1 {
+        font-size: 2.2rem; /* Kecilkan ukuran font di HP */
+    }
+
+    /* 4. Ubah Flex/Grid menjadi satu kolom (Tumpuk ke bawah) */
+    .about-content, .service-content, .contact-container, .footer-grid {
+        flex-direction: column;
+        grid-template-columns: 1fr; /* Jadi 1 kolom */
+        text-align: center;
+    }
+
+    /* 5. Pastikan Gambar tidak melewati batas layar */
+    .about-content img, .service-content img {
+        width: 100%; /* Gambar jadi selebar layar HP */
+        max-width: none;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr; /* Galeri jadi 1 kolom di HP */
+    }
+
+    /* 6. Fix Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .menu-card h4 {
+        font-size: 1rem;
+    }
+
+    /* 7. Modal Responsif */
+    .modal-content {
+        width: 95%;
+        padding: 30px 20px;
+    }
+
+    .modal-image {
+        max-width: 250px;
+    }
+
+    /* 8. Services Modal Mobile Fixes */
+    .modal-large {
+        max-width: 90%;
+        width: 90%;
+    }
+
+    .modal-large h2 {
+        font-size: 1.5rem;
+    }
+
+    .services-detail {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-item {
+        padding: 15px;
+    }
+
+    .service-item h3 {
+        font-size: 1rem;
+    }
+
+    .service-item p {
+        font-size: 0.9rem;
+    }
+}
